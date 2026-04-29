@@ -1,10 +1,17 @@
-<!ELEMENT activitats (activitat+)>
-<!ELEMENT activitat (nom, monitor, horari?, participant+, lloc)>
-<!ATTLIST activitat 
-    codi CDATA #REQUIRED
-    tipus (esportiva | artistica) #REQUIRED>
-<!ELEMENT nom (#PCDATA)>
-<!ELEMENT monitor (#PCDATA)>
-<!ELEMENT horari (#PCDATA)>
-<!ELEMENT participant (#PCDATA)>
-<!ELEMENT lloc (#PCDATA)>
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE activitats SYSTEM "actividades.dtd">
+<activitats>
+  <activitat codi="A01" tipus="esportiva">
+    <nom>Futbol</nom>
+    <monitor>Joan</monitor>
+    <horari>17:00</horari>
+    <participant>Marc</participant>
+    <lloc>exterior</lloc>
+  </activitat>
+  <activitat codi="A02" tipus="artistica">
+    <nom>Pintura</nom>
+    <monitor>Anna</monitor>
+    <participant>Laia</participant>
+    <lloc>interior</lloc>
+  </activitat>
+</activitats>
