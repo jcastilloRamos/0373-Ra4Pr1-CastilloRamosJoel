@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<botiga xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="tienda.xsd">
+  <producte id="P01" estat="nou">
+    <nom>Raton</nom>
+    <preu>15.50</preu>
+    <stock>10</stock>
+    <categoria>informatica</categoria>
+    <marca>Logitech</marca>
+    <etiqueta>gaming</etiqueta>
+  </producte>
+  <producte id="P02" estat="oferta">
+    <nom>Libro XML</nom>
+    <preu>20.00</preu>
+    <stock>5</stock>
+    <categoria>llibres</categoria>
+  </producte>
+</botiga>
+ 
