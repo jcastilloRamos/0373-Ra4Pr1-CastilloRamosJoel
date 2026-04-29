@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE alumne SYSTEM "alumno.dtd">
+<alumne id="A01" tipus="presencial">
+  <nom>Joel</nom>
+  <cognom>Castillo</cognom>
+  <telefon>600111222</telefon>
+  <modul>Llenguatges de marques</modul>
+</alumne>
